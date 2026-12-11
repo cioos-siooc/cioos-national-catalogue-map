@@ -121,8 +121,8 @@ basemaps:
       fr: "Bathymétrie"
       en: "Bathymetry"
     key: "bathymetry"
-    url: "https://server.arcgisonline.com/ArcGIS/rest/services/Ocean/World_Ocean_Base/MapServer/tile/{z}/{y}/{x}"
-    attribution: "Tiles &copy; Esri &mdash; Sources: GEBCO, NOAA, CHS, OSU, UNH, CSUMB, National Geographic, DeLorme, NAVTEQ, and Esri"
+    url: "https://tiles.emodnet-bathymetry.eu/2020/baselayer/web_mercator/{z}/{x}/{y}.png"
+    attribution: "EMODnet Bathymetry Consortium (2020): EMODnet Digital Bathymetry (DTM 2020), <a href=\"https://doi.org/10.12770/bb6a87dd-e579-4036-abe1-e649cea9881a\" target=\"_blank\">CC BY 4.0</a>"
     checked: true
     maxZoom: 10
   - name:
